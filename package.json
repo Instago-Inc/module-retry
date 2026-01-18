@@ -1,0 +1,16 @@
+{
+  "name": "@instago/retry",
+  "version": "1.0.1",
+  "description": "Module retry",
+  "main": "index.js",
+  "license": "SEE LICENSE IN LICENSE",
+  "keywords": [
+    "instago",
+    "retry"
+  ],
+  "files": [
+    "index.js",
+    "ReadMe.MD",
+    "LICENSE"
+  ]
+}

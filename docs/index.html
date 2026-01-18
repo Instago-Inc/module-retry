@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>retry Documentation</title>
+    <style>
+      body {
+        margin: 0;
+        padding: 48px 24px;
+        font-family: Arial, sans-serif;
+        background: #0f172a;
+        color: #e2e8f0;
+      }
+      main {
+        max-width: 760px;
+        margin: 0 auto;
+      }
+      h1 {
+        margin: 0 0 12px;
+        font-size: 28px;
+      }
+      .intro {
+        font-size: 16px;
+        color: #e2e8f0;
+      }
+      p {
+        margin: 0 0 16px;
+        color: #cbd5f5;
+      }
+      ul {
+        margin: 12px 0 0;
+        padding-left: 18px;
+      }
+      a {
+        color: #93c5fd;
+      }
+      .section {
+        margin-top: 28px;
+      }
+      .muted {
+        color: #94a3b8;
+        font-size: 14px;
+        margin: 6px 0 0;
+      }
+      .code {
+        background: #0b1220;
+        border: 1px solid #1e293b;
+        border-radius: 10px;
+        padding: 16px;
+        white-space: pre-wrap;
+        word-break: break-word;
+        font-size: 13px;
+        line-height: 1.5;
+        color: #e2e8f0;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>module/retry - V8 module</h1>
+      <p class="intro">module/retry - V8 module</p>
+      <p class="muted">Learn more at <a href="https://instago.ai" target="_blank" rel="noopener">https://instago.ai</a>.</p>
+      <div class="section">
+        <h2>Technical reference</h2>
+        <p>module/retry - V8 module</p>
+<p>This module is a tiny placeholder that demonstrates how to wire up a V8 module entrypoint and return a consistent response object. It is intended as a starting point for building retry helpers in workflows.</p>
+<p>Learn more at https://instago.ai.</p>
+<p>Technical reference</p>
+<p>Exports</p>
+<ul>
+<li>example(args)</li>
+<li>Returns: { ok, args }</li>
+</ul>
+<p>Usage</p>
+<pre class="code"><code>
+const retry = require(&#x27;retry@latest&#x27;);
+
+const res = retry.example({ foo: &#x27;bar&#x27; });
+// res =&gt; { ok: true, args: { foo: &#x27;bar&#x27; } }
+</code></pre>
+<p>Configuration</p>
+<ul>
+<li>No environment keys are required or optional.</li>
+</ul>
+<p>Examples</p>
+<pre class="code"><code>
+const retry = require(&#x27;retry@latest&#x27;);
+
+function run() {
+  const out = retry.example({ task: &#x27;demo&#x27; });
+  if (!out.ok) {
+    console.error(&#x27;retry example failed&#x27;);
+  } else {
+    console.log(&#x27;retry example ok:&#x27;, out.args);
+  }
+}
+
+run();
+</code></pre>
+      </div>
+      
+    </main>
+  </body>
+</html>
